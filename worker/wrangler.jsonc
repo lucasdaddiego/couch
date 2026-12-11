@@ -16,7 +16,7 @@
 //   absent).
 {
   "name": "couch-board",
-  "main": "src/index.js",
+  "main": "src/entry.js",
   "compatibility_date": "2026-12-08",
   "workers_dev": false,
   "routes": [{ "pattern": "board.example.com", "custom_domain": true }],

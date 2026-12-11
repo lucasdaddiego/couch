@@ -147,6 +147,10 @@ Worker with them fetches the readings into one cache entry and gives
   miniflare; `zsh dev.zsh` then serves the Worker on the Mac's LAN address
   at port 8787 for a console on the same network (`board_url.txt` with that
   URL).
+- `src/entry.js` is the entry module (`main`): it passes on the default
+  handler of `src/index.js` alone. workerd accepts only functions and
+  handlers as named exports of the entry, and `src/index.js` also exports
+  its constants for the tests.
 - `node --test test/*.test.js` runs all but the workerd tests, with no
   `npm install` (as CI does).
 - The fixtures are public answers fetched on 2026-10-16 (Open-Meteo for
